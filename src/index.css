@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg-top: #0f1824;
+  --bg-bottom: #1f2d3b;
+  --panel: rgba(9, 15, 24, 0.8);
+  --panel-border: rgba(255, 255, 255, 0.12);
+  --text: #eff5fb;
+  --muted: #9db0c7;
+  --accent: #ff8a3d;
+  --danger: #f05d5d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 12% 15%, rgba(32, 92, 168, 0.4), transparent 36%),
+    radial-gradient(circle at 88% 82%, rgba(252, 146, 67, 0.23), transparent 42%),
+    linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+}

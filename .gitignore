@@ -1,0 +1,5 @@
+node_modules/
+dist/
+# public/data/ — uncomment to ignore generated match JSON; keep index.json committed
+*.pyc
+__pycache__/
